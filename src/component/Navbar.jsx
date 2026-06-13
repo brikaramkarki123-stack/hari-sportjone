@@ -10,7 +10,7 @@ const Navbar = () => {
           display: flex;
           justify-content: space-between;
           align-items: center;
-          background-color: #38c4c4;
+          background-color: #611edd;
           padding: 1rem 2rem;
           font-family: sans-serif;
           box-shadow: 0 2px 5px rgba(0,0,0,0.2);
@@ -39,7 +39,7 @@ const Navbar = () => {
         }
 
         .nav-links a:hover {
-          color: #00adb5;
+          color: #13dde7;
         }
       `}</style>
 
